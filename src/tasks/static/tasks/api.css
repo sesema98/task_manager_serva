@@ -1,0 +1,28 @@
+.task-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.5rem;
+  transition: 0.3s;
+}
+
+.task-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.badge {
+  padding: 0.2rem 0.6rem;
+  border-radius: 0.4rem;
+  font-size: 0.8rem;
+  margin-right: 0.3rem;
+  color: white;
+}
+
+.high { background: #dc2626; }   /* rojo */
+.medium { background: #facc15; color: black; } /* amarillo */
+.low { background: #16a34a; }    /* verde */
+.pending { background: #6b7280; } 
+.in_progress { background: #2563eb; }
+.completed { background: #22c55e; }
